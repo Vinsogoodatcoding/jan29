@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //compare two dates
+        const deadline = new Date('2025-12-31')
+        const turnin = new Date()
+        console.log(deadline - turnin) //measured in milliseconds
+        if (turnin > deadline) {
+            console.log(`"NO LATE WORK" It was due at:" ${turnin}`)
+            console.log(`"You turned it in at:" ${turnin}`)
+        }
+        else {
+            console.log("ACCEPTED")
+        }
+    </script>
+</body>
+</html>
